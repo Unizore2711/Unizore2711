@@ -1,4 +1,4 @@
-# Hi there, I'm [Thalia Lian] 🚀
+# Hi there, I'm Thalia Lian 🚀
 
 A Product Maker bridging the gap between Human Emotions and AI Capabilities. 
 
