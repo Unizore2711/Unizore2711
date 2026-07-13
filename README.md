@@ -1,4 +1,4 @@
-# Hi there, I'm [你的名字/英文名] 🚀
+# Hi there, I'm [Thalia Lian] 🚀
 
 A Product Maker bridging the gap between Human Emotions and AI Capabilities. 
 
